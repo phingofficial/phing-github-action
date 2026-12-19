@@ -2,6 +2,8 @@
 set -e
 PATH=/tmp/vendor/bin:$PATH
 
+composer global require --no-progress --no-interaction "phing/phing:${PHING_VERSION:-3.1.2}"
+
 cmd="phing"
 
 if [ -n "$ACTION_QUIET" ]
@@ -52,5 +54,6 @@ then
     cmd="$cmd $ACTION_TARGETS"
 fi
 
+phing -version
 echo "Command: $cmd"
 eval "$cmd"
