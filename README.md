@@ -5,7 +5,7 @@ Run your Phing Build in your GitHub Actions.
 
 ## Configuration
 
-Create your GiTHub Workflow config in `.github/workflows/build.yml` or similar to run your **phing** `build.xml`
+Create your GitHub Workflow config in `.github/workflows/build.yml` or similar to run your **phing** `build.xml`
 
 ```yaml
 name: CI
