@@ -5,7 +5,7 @@ author: The Phing Project
 inputs:
   version:
     description: use given phing version
-    default: 2.16.3
+    default: 3.1.2
     required: false
   buildfile:
     description: use given buildfile
@@ -38,9 +38,8 @@ inputs:
 runs:
   using: 'docker'
   image: 'Dockerfile'
-  args:
-    - PHING_VERSION=${{ inputs.version }}
   env:
+    PHING_VERSION: ${{ inputs.version }}
     ACTION_BUILDFILE: ${{ inputs.buildfile }}
     ACTION_TARGETS: ${{ inputs.targets }}
     ACTION_QUIET: ${{ inputs.quiet }}

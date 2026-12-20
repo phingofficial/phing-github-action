@@ -29,7 +29,7 @@ jobs:
 | buildfile       | location of the build file                        | `build.xml` |
 | targets         | targets to run as space separated list            | n/a         |
 | user-properties | user properties as space separated list [a=b c=d] | n/a         |
-| version         | phing version to use                              | 2.16.3      |
+| version         | phing version to use                              | 3.1.2       |
 
 #### To execute a build with `custom/path/to/build.xml` as a phing build file use:
 
@@ -47,7 +47,7 @@ jobs:
       - name: Phing Build
         uses: phingofficial/phing-github-action@main
         with:
-            buildfile: custom/path/to/build.xml
+          buildfile: custom/path/to/build.xml
 ```
 
 #### Run targets:
@@ -66,7 +66,7 @@ jobs:
       - name: Phing Build
         uses: phingofficial/phing-github-action@main
         with:
-            targets: build deploy
+          targets: build deploy
 ```
 
 #### Invoke with user properties:
@@ -85,7 +85,7 @@ jobs:
       - name: Phing Build
         uses: phingofficial/phing-github-action@main
         with:
-            user-properties: foo=bar my=self you=too
+          user-properties: foo=bar my=self you=too
 ```
 
 ### Control output:
@@ -116,14 +116,15 @@ jobs:
       - name: Phing Build
         uses: phingofficial/phing-github-action@main
         with:
-            verbose: true
-            debug: true
+          verbose: true
+          debug: true
 ```
 
 ### Versions
 
-By default, the action will use `phing 2.16.3`.
+By default, the action will use `phing 3.1.2`.
 To change that behavior use the action with the `version` parameter.
+
 ```yaml
 name: CI
 
@@ -138,7 +139,7 @@ jobs:
       - name: Phing Build
         uses: phingofficial/phing-github-action@main
         with:
-            version: 3.0.0-alpha4
+          version: 3.0.1
 ```
 
 ## Phing in Action
